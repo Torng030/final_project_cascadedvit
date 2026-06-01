@@ -406,6 +406,6 @@ PyTorch 2.6 起 `torch.load` 預設 `weights_only=True`，載入含有 `argparse
 ## 參考資料
 
 - S. Sivakumar and F. Z. Qureshi, "CascadedViT: Cascaded chunk-feedforward and cascaded group attention vision transformer," arXiv:2511.14111, 2025. [[arXiv]](https://arxiv.org/abs/2511.14111) [[GitHub]](https://github.com/vclab/cascaded-vit)
-- N. Setyawan et al., "MicroViT: A vision transformer with low complexity self attention for edge device," ISCAS 2025. [[arXiv]](https://arxiv.org/abs/2502.05800)
+- N. Setyawan et al., "MicroViT: A vision transformer with low complexity self attention for edge device," ISCAS 2025. [[arXiv]](https://arxiv.org/abs/2502.05800) [[GitHub]](https://github.com/novendrastywn/MicroViT)
 - ImageNet-100 資料集（[Kaggle](https://www.kaggle.com/datasets/ambityga/imagenet100)）
 - [timm](https://github.com/huggingface/pytorch-image-models) v0.5.4
