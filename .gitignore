@@ -1,0 +1,7 @@
+__pycache__/
+output/
+wandb/
+dataset/
+my_venv/
+*.pyc
+*.pth
